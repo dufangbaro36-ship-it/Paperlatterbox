@@ -1691,7 +1691,7 @@
           <button class="carousel-arrow" type="button" onclick="moveCarousel(-1)">‹</button>
           <div class="carousel-track">
             <div class="c-polaroid side" onclick="moveCarousel(-1)"><img id="cPrevImg" src="polaroid6.jpg" alt="Previous" /></div>
-            <div class="c-polaroid center"><img id="cCenterImg" src="photo1.jpg" alt="Current" /></div>
+            <div class="c-polaroid center"><img id="cCenterImg" src="polaroid1.jpg" alt="Current" /></div>
             <div class="c-polaroid side" onclick="moveCarousel(1)"><img id="cNextImg" src="polaroid2.jpg" alt="Next" /></div>
           </div>
           <button class="carousel-arrow" type="button" onclick="moveCarousel(1)">›</button>
@@ -1955,7 +1955,7 @@
 
     /* Polaroid Carousel synced with the 6 Gallery photos */
     function getGallerySrcs() {
-      return [1, 2, 3, 4, 5, 6].map((n) => document.getElementById("memPhoto" + n).src);
+      return [1, 2, 3, 4, 5, 6].map((n) => "polaroid" + n + ".jpg");
     }
     function syncCarousel() {
       const srcs = getGallerySrcs();
